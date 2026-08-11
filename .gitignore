@@ -1,0 +1,29 @@
+# Python bytecode and cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Environment variables & secrets
+.env
+
+# IDE & editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Scraped output data (uncomment if you don't want to track output files)
+movies.txt
+# *.csv
+# *.json
+# *.log
